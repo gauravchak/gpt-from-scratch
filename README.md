@@ -27,5 +27,5 @@ This repository contains educational implementations of Generative Pre-trained T
 To train a model, simply run the corresponding script, for example:
 
 ```bash
-python train_gpt_char.py
+python gpt_with_flash_attn.py
 ```
