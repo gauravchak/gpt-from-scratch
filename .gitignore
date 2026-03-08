@@ -1,2 +1,6 @@
-.vscode/
+__pycache__/
+*.pyc
 input.txt
+.DS_Store
+.vscode/
+venv/

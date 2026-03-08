@@ -17,10 +17,10 @@ This repository contains educational implementations of Generative Pre-trained T
 ## Files
 
 - **`prepare_data.py`**: Downloads the Tiny Shakespeare dataset.
-- **`train_gpt_char.py`**: A character-level GPT model. Includes Flash Attention optimization.
+- **`model.py`**: A clean, standalone reference implementation of the GPT architecture.
+- **`gpt_with_flash_attn.py`**: A character-level GPT model. Includes Flash Attention optimization.
 - **`train_gpt_bpe.py`**: A GPT model using BPE tokenization (via `tiktoken`), similar to GPT-2.
 - **`train_gpt_kv.py`**: A GPT model implementing Key-Value (KV) caching for efficient inference generation.
-- **`model.py`**: A clean, standalone reference implementation of the GPT architecture.
 
 ## Usage
 
